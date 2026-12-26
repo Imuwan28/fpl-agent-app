@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' blob: data:; style-src 'self'; connect-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="dark">
+<title>Gaffer</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2a0030">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css?v=e2c384298122">
+<script src="watch.js" defer></script>
+<script type="module" src="js-e2c384298122/main.js"></script>
+</head>
+<body>
+<header><h1>Gaffer</h1><p id="clock"></p></header>
+<main id="view" tabindex="-1"><p>Opening Gaffer.</p></main>
+<nav aria-label="Sections">
+<button data-tab="advice"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</button>
+<button data-tab="team"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 3 7l2 5 3-1v9h8v-9l3 1 2-5-5-3q-4 4-8 0z"/></svg>Team</button>
+<button data-tab="rivals"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4q0 4 4 5M17 6h3q0 4-4 5M12 14v4M8 20h8"/></svg>Rivals</button>
+<button data-tab="score"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>Score</button>
+</nav>
+<dialog id="sheet"></dialog>
+<p id="toast" role="status" popover="manual"></p>
+</body>
+</html>
